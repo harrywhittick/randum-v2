@@ -1,9 +1,11 @@
 # randum-v2
-A Python Pygame based random number generator. also its feauture rich
-
-
-# randum-v2
 A Python Pygame based random number generator. also its feature rich unlike v1.
+
+How to install? 
+
+As github only allows 25mb files, im forced to use google drive to upload this. here you go!
+
+https://drive.google.com/file/d/14NVfSruwtklug7-Orjt8n3uCUX_WXgiO/view?usp=sharing
 
 _**What's new?**_
 
